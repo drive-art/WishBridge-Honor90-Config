@@ -35,10 +35,12 @@
         "mem",
         "🔑 chmod",
         "📥 pkg install",
-        "wb-backup"
+        "wb-backup",
+        "git config user.name",
+        "mem"
       ]
     }
   ],
   "topics": [],
-  "last_history_line": 239
+  "last_history_line": 242
 }
