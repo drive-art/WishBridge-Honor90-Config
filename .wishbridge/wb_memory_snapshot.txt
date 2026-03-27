@@ -1,0 +1,28 @@
+╔══════════════════════════════════════════╗
+║     📋 WishBridge Memory — 7 дней        ║
+╚══════════════════════════════════════════╝
+Снимок: 2026-03-27 11:24
+
+━━━ АКТИВНАЯ ПАМЯТЬ (2/7 дней) ━━━
+
+📅 2026-03-26 | чистка системы
+   • cleanup_cloud_backups;     else         log_err…
+   • cleanup_cloud_backups() {     log_info "Проверя…
+   • local files_to_delete=$(rclone ls "$CLOUD_REMOT…
+   • main() {     local mode="${1:-local}"  # По умо…
+   • local backup_path=$(create_backup);
+   • cleanup_old_backups;
+   • if [ "$mode" == "cloud" ]; then         upload_…
+   • if [ -f "$backup_path" ]; then         ls -lh "…
+   • main "$@"
+   • 📁 файл [backup.sh]
+
+📅 2026-03-27 | установка / настройка системы ◀ СЕГОДНЯ
+   • ✏️  редактирование
+   • rclone listremotes
+   • mem
+   • 🔑 chmod
+   • 📥 pkg install
+   • wb-backup
+
+══ КОНЕЦ ПАМЯТИ ══

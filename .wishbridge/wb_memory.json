@@ -1,0 +1,44 @@
+{
+  "days": [
+    {
+      "date": "2026-03-26",
+      "topic": "чистка системы",
+      "events": [
+        "tar -czf - \"${existing_targets[@]}\" 2>/dev/null…",
+        "tar -czvf \"$backup_path\" \"${existing_targets[@]…",
+        "done;         echo \"\" # Новая строка после точек",
+        "fi;",
+        "else         log_error \"Архив не создался! Пров…",
+        "cleanup_old_backups() {     log_info \"Очистка с…",
+        "find \"$BACKUP_DIR\" -name \"wishbridge_*.tar.gz\" …",
+        "local remaining=$(find \"$BACKUP_DIR\" -name \"wis…",
+        "if ! rclone listremotes | grep -q \"^${CLOUD_REM…",
+        "if rclone copy \"$backup_path\" \"$CLOUD_REMOTE\" -…",
+        "cleanup_cloud_backups;     else         log_err…",
+        "cleanup_cloud_backups() {     log_info \"Проверя…",
+        "local files_to_delete=$(rclone ls \"$CLOUD_REMOT…",
+        "main() {     local mode=\"${1:-local}\"  # По умо…",
+        "local backup_path=$(create_backup);",
+        "cleanup_old_backups;",
+        "if [ \"$mode\" == \"cloud\" ]; then         upload_…",
+        "if [ -f \"$backup_path\" ]; then         ls -lh \"…",
+        "main \"$@\"",
+        "📁 файл [backup.sh]"
+      ]
+    },
+    {
+      "date": "2026-03-27",
+      "topic": "установка / настройка системы",
+      "events": [
+        "✏️  редактирование",
+        "rclone listremotes",
+        "mem",
+        "🔑 chmod",
+        "📥 pkg install",
+        "wb-backup"
+      ]
+    }
+  ],
+  "topics": [],
+  "last_history_line": 239
+}

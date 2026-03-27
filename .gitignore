@@ -1,0 +1,6 @@
+AI/cactus-models/*
+WishBridge/backups/*
+WishBridge/logs/*
+*.so
+*.tar.gz
+__pycache__/
