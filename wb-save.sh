@@ -14,7 +14,7 @@ echo -e "${C}>>> Синхронизация конфигурации WishBridge.
 cd ~
 
 # 1. Добавляем изменения (только те, что не в .gitignore)
-git add .bashrc wb-backup.sh .wishbridge/ wb-save.sh .gitignore
+git add .bashrc wb_memory.py wb-backup.sh .wishbridge/ wb-save.sh .gitignore
 
 # 2. Спрашиваем описание изменений
 echo -ne "${G}Что именно ты изменил? (Enter для 'Update config'): ${NC}"
