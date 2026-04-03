@@ -28,19 +28,57 @@
     },
     {
       "date": "2026-03-27",
+      "topic": "диагностика системы",
+      "events": [
+        "| Телефон | CPU | RAM | Модель | Скорость | Кач…",
+        "|---------|-----|-----|--------|----------|----…",
+        "| Honor 90 | SD 7 Gen1 | 12GB | Qwen3-1.7B INT4…",
+        "| Poco X3 Pro | SD 860 | 6GB | Qwen3-0.6B INT8 …",
+        "| Poco F1 | SD 845 | 6GB | Qwen3-0.6B INT8 | ~1…",
+        "| Asus ZB631KL | SD 660 | 3.7GB | — | — | ❌ мал…",
+        "```bash",
+        "wget \"https://huggingface.co/Cactus-Compute/Qwe…",
+        "curl -L -o ~/WishBridge/MODELS.md \"https://raw.…",
+        "📁 файл",
+        "🚀 wb команда",
+        "🔍 диагностика [doctor.sh]",
+        "🔍 диагностика",
+        "wb logs",
+        "wb mem",
+        "wb ses",
+        "git remote -v",
+        "git status",
+        "git log --oneline -n 5",
+        "tree -L 2"
+      ]
+    },
+    {
+      "date": "2026-03-31",
       "topic": "установка / настройка системы",
       "events": [
-        "✏️  редактирование",
-        "rclone listremotes",
-        "mem",
-        "🔑 chmod",
+        "sleep 5",
+        "netstat -tlnp 2>/dev/null | grep 8080 || echo \"…",
+        "sleep 15",
+        "tail -5 ~/AI/engine.log",
         "📥 pkg install",
-        "wb-backup",
-        "git config user.name",
+        "ss -tlnp | grep 8080",
+        "ps aux | grep python | grep -v grep",
+        "kill -9 13558",
+        "sleep 2",
+        "ps aux | grep core_engine | grep -v grep || ech…",
+        "🐍 python [core_engine.py]",
+        "sleep 12",
+        "curl -s http://127.0.0.1:8080/v1/chat/completio…",
+        "mem",
+        "cat ~/AI/engine.log",
+        "🛑 pkill",
+        "sleep 3",
+        "ss -tlnp | grep 8080 || echo \"Порт свободен\"",
+        "sleep 10",
         "mem"
       ]
     }
   ],
   "topics": [],
-  "last_history_line": 242
+  "last_history_line": 500
 }

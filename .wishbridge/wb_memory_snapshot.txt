@@ -1,9 +1,9 @@
 ╔══════════════════════════════════════════╗
 ║     📋 WishBridge Memory — 7 дней        ║
 ╚══════════════════════════════════════════╝
-Снимок: 2026-03-27 16:45
+Снимок: 2026-04-03 06:44
 
-━━━ АКТИВНАЯ ПАМЯТЬ (2/7 дней) ━━━
+━━━ АКТИВНАЯ ПАМЯТЬ (3/7 дней) ━━━
 
 📅 2026-03-26 | чистка системы
    • cleanup_cloud_backups;     else         log_err…
@@ -17,14 +17,28 @@
    • main "$@"
    • 📁 файл [backup.sh]
 
-📅 2026-03-27 | установка / настройка системы ◀ СЕГОДНЯ
-   • ✏️  редактирование
-   • rclone listremotes
+📅 2026-03-27 | диагностика системы
+   • 🚀 wb команда
+   • 🔍 диагностика [doctor.sh]
+   • 🔍 диагностика
+   • wb logs
+   • wb mem
+   • wb ses
+   • git remote -v
+   • git status
+   • git log --oneline -n 5
+   • tree -L 2
+
+📅 2026-03-31 | установка / настройка системы
+   • 🐍 python [core_engine.py]
+   • sleep 12
+   • curl -s http://127.0.0.1:8080/v1/chat/completio…
    • mem
-   • 🔑 chmod
-   • 📥 pkg install
-   • wb-backup
-   • git config user.name
+   • cat ~/AI/engine.log
+   • 🛑 pkill
+   • sleep 3
+   • ss -tlnp | grep 8080 || echo "Порт свободен"
+   • sleep 10
    • mem
 
 ══ КОНЕЦ ПАМЯТИ ══
