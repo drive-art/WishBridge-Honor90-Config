@@ -1,0 +1,24 @@
+# Системное
+.bash_history
+.cache/
+.config/
+storage/
+
+# Тестовые файлы
+test_*.py
+speed_check.py
+cactus_patch.py
+
+# Логи и рантайм
+logs/
+*.log
+*.lock
+__pycache__/
+*.pyc
+
+# Бэкапы
+*_backup_*.py
+backups/
+
+# AI модели и библиотеки
+../AI/
